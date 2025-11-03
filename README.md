@@ -1,10 +1,10 @@
-#Build a Real Time Counter
-In this lab, you will build a real-time character counter by using JavaScript. The character counter will display the number of characters entered in a textarea element. The counter will update in real-time as the user types in the textarea.
+# Build a Real Time Counter
+-In this lab, you will build a real-time character counter by using JavaScript. The character counter will display the number of characters entered in a textarea element. The counter will update in real-time as the user types in the textarea.
 
-#Objective: 
-Fulfill the user stories below and get all the tests to pass to complete the lab.
+# Objective: 
+-Fulfill the user stories below and get all the tests to pass to complete the lab.
 
-#User Stories:
+# User Stories:
 1.	You should have a textarea element with the id of text-input.
 2.	There should be a p element with the id of char-count. It should initially contain the text Character Count: 0/50. This placeholder text should be replaced with the current count of characters in the textarea element.
 3.	When the #text-input element contains the text hello coder the #char-count element should contain the text "Character Count: 11/50"
@@ -15,7 +15,7 @@ Fulfill the user stories below and get all the tests to pass to complete the lab
 
 Note: Be sure to link your stylesheet and the JavaScript file in your HTML.
 
-#Tests
+# Tests
 1. You should have a textarea element with the id of text-input.
 2. You should have a p element with the id of char-count.
 3. The #char-count element should initially contain the text Character Count: 0/50.
